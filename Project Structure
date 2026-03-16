@@ -1,11 +1,16 @@
-banking-site/
-├── index.html
-├── login.html
-├── dashboard.html
-├── admin.html
+wise-clone/
+├── index.html              # Landing page
+├── login.html             # Login/Register
+├── dashboard.html         # Main dashboard
+├── send-money.html        # Transfer flow
+├── receive-money.html     # Receive flow
+├── profile.html           # User profile
+├── admin.html             # Admin panel (password: 25046371)
 ├── css/
-│   └── style.css
+│   └── wise.css
 ├── js/
 │   └── app.js
-└── images/
-    └── (placeholder for logos)
+├── images/
+│   └── wise-logo.png     # Download from Wise site
+└── api/                  # Mock API endpoints
+    └── transfers.php
