@@ -1,0 +1,11 @@
+banking-site/
+├── index.html
+├── login.html
+├── dashboard.html
+├── admin.html
+├── css/
+│   └── style.css
+├── js/
+│   └── app.js
+└── images/
+    └── (placeholder for logos)
